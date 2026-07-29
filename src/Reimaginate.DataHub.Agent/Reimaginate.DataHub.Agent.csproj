@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFramework>net10.0</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<GeneratePackageOnBuild>True</GeneratePackageOnBuild>
+		<Description>Agent helpers for integrating DataHub client calls, shared models, validation, and processing lock workflows.</Description>
+		<PackageTags>datahub;agent;client;processing-lock;reimaginate</PackageTags>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="FluentValidation" Version="12.1.1" />
+		<PackageReference Include="Reimaginate.Mediator.Abstractions" Version="1.3.0" />
+		<PackageReference Include="Reimaginate.ProcessingLockService" Version="2.1.0" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<PackageReference Include="Reimaginate.DataHub.Client" Version="1.4.0" />
+		<PackageReference Include="Reimaginate.DataHub.SharedModels" Version="1.4.0" />
+	</ItemGroup>
+
+</Project>

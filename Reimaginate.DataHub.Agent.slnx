@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="src/Reimaginate.DataHub.Agent.TestFramework/Reimaginate.DataHub.Agent.TestFramework.csproj" />
+  <Project Path="src/Reimaginate.DataHub.Agent/Reimaginate.DataHub.Agent.csproj" />
+</Solution>

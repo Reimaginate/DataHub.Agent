@@ -1,7 +1,7 @@
 # DataHub Agent
 
 This repository contains the buildable public source snapshot for version
-1.4.0-rc3 of the core Reimaginate DataHub agent packages:
+1.4.0-rc4 of the core Reimaginate DataHub agent packages:
 
 - `Reimaginate.DataHub.Agent`
 - `Reimaginate.DataHub.Agent.TestFramework`
@@ -41,4 +41,9 @@ See [SUPPORT.md](SUPPORT.md) for the support policy.
 
 ## License
 
-The source and packages are licensed under the [MIT License](LICENSE).
+The Agent source and official Agent packages are licensed under the
+[MIT License](LICENSE), including Agent copies of code that may also appear in
+DataHub. DataHub client and shared-contract dependencies remain separately
+licensed under DataHub's Business Source License 1.1. See
+[LICENSING.md](LICENSING.md) and
+[THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).

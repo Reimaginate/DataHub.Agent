@@ -10,3 +10,9 @@ test DSLs live in sibling packages such as
 Source: https://github.com/Reimaginate/DataHub.Agent
 
 Support: support@reimaginate.online
+
+## Licensing
+
+This Agent package is MIT licensed. Separately restored dependencies retain
+their own licences. The package includes `LICENSING.md` and
+`THIRD-PARTY-NOTICES.md` with the complete details.

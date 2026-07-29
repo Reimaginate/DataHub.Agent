@@ -7,3 +7,10 @@ This package supports DataHub agent-style components that coordinate work throug
 Source: https://github.com/Reimaginate/DataHub.Agent
 
 Support: support@reimaginate.online
+
+## Licensing
+
+This Agent package is MIT licensed. Its separately restored DataHub client and
+shared-contract dependencies retain the DataHub Business Source License 1.1;
+the Agent MIT licence does not relicense them. The package includes
+`LICENSING.md` and `THIRD-PARTY-NOTICES.md` with the complete details.

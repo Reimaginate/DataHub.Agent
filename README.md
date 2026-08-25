@@ -1,7 +1,7 @@
 # DataHub Agent
 
 This repository contains the buildable public source snapshot for version
-1.4.0 of the core Reimaginate DataHub agent packages:
+1.4.1 of the core Reimaginate DataHub agent packages:
 
 - `Reimaginate.DataHub.Agent`
 - `Reimaginate.DataHub.Agent.TestFramework`

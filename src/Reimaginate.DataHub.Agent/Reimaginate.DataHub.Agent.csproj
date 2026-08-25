@@ -15,8 +15,8 @@
 	</ItemGroup>
 
 	<ItemGroup>
-		<PackageReference Include="Reimaginate.DataHub.Client" Version="1.4.0" />
-		<PackageReference Include="Reimaginate.DataHub.SharedModels" Version="1.4.0" />
+		<PackageReference Include="Reimaginate.DataHub.Client" Version="1.4.1" />
+		<PackageReference Include="Reimaginate.DataHub.SharedModels" Version="1.4.1" />
 	</ItemGroup>
 
 </Project>
